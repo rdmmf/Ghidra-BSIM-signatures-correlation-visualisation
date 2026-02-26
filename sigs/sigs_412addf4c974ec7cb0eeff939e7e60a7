@@ -1,0 +1,542 @@
+<description layout_version="5" major="6" minor="1" settings="0x4d">
+<execlist>
+<exe>
+  <md5>412addf4c974ec7cb0eeff939e7e60a7</md5>
+  <name>412addf4c974ec7cb0eeff939e7e60a7</name>
+  <arch>MIPS:BE:32:default</arch>
+  <compiler>default</compiler>
+  <date millis="0x135">0x699d85b8</date>
+  <repository>ghidra:/home/user/ghidra-projects/Mirai-analysis.gpr</repository>
+</exe>
+<fdesc name="FUN_00110c24" addr="0x110c24">
+<lshcosine>
+ <hash>0x5ed9a1</hash>
+ <hash tf="3">0x62088a</hash>
+ <hash>0xc48851</hash>
+ <hash>0x139e6c3</hash>
+ <hash>0x28ee6d7</hash>
+ <hash tf="2">0x3156ae6</hash>
+ <hash>0x3913f69</hash>
+ <hash>0x45dc632</hash>
+ <hash tf="2">0x4ba3d08</hash>
+ <hash>0x53c2a25</hash>
+ <hash>0x6491d18</hash>
+ <hash>0x657e19c</hash>
+ <hash>0x69047ff</hash>
+ <hash>0x829e2de</hash>
+ <hash>0x90f4397</hash>
+ <hash tf="3">0xa07342a</hash>
+ <hash>0xb52d347</hash>
+ <hash tf="3">0xbe28207</hash>
+ <hash>0xc96e08b</hash>
+ <hash>0xd106b01</hash>
+ <hash>0xdb20f1f</hash>
+ <hash tf="2">0xe2eb525</hash>
+ <hash>0xe6cf425</hash>
+ <hash>0xeee1894</hash>
+ <hash tf="2">0xf615be8</hash>
+ <hash>0xf92c659</hash>
+ <hash tf="5">0xff2fb9f</hash>
+ <hash>0x1064427d</hash>
+ <hash tf="4">0x10d47fff</hash>
+ <hash tf="3">0x11205833</hash>
+ <hash>0x1179141a</hash>
+ <hash>0x119ab15c</hash>
+ <hash>0x1308f16b</hash>
+ <hash>0x132d50b8</hash>
+ <hash>0x13516a04</hash>
+ <hash>0x13ed2626</hash>
+ <hash>0x1434c01b</hash>
+ <hash>0x149b2060</hash>
+ <hash>0x155f0549</hash>
+ <hash>0x15bdd5ca</hash>
+ <hash>0x17f9aabb</hash>
+ <hash>0x1a14156e</hash>
+ <hash>0x1ab6bcfa</hash>
+ <hash>0x1b47ebd5</hash>
+ <hash>0x1b7b640f</hash>
+ <hash tf="3">0x1c927f85</hash>
+ <hash>0x1ca23e05</hash>
+ <hash>0x1d73589b</hash>
+ <hash>0x1e0a8aa0</hash>
+ <hash>0x1f8b01a7</hash>
+ <hash>0x1fbdafa8</hash>
+ <hash>0x2017af81</hash>
+ <hash>0x21344577</hash>
+ <hash>0x21d9c6b5</hash>
+ <hash>0x223c4fb6</hash>
+ <hash>0x2303fb8c</hash>
+ <hash tf="5">0x23a60ff3</hash>
+ <hash>0x23d040d1</hash>
+ <hash>0x253f9948</hash>
+ <hash tf="9">0x2549058d</hash>
+ <hash>0x2595bbe2</hash>
+ <hash>0x277243b2</hash>
+ <hash tf="6">0x28cc02f1</hash>
+ <hash tf="3">0x2b8ac742</hash>
+ <hash>0x2b9ce938</hash>
+ <hash>0x2bbcaa8b</hash>
+ <hash tf="4">0x2bcc98a5</hash>
+ <hash tf="5">0x2bf8a6f8</hash>
+ <hash>0x2c916e5a</hash>
+ <hash>0x2cfe1269</hash>
+ <hash>0x2e06807d</hash>
+ <hash>0x2e1df015</hash>
+ <hash tf="4">0x2e4aeb20</hash>
+ <hash tf="2">0x2ef3d30b</hash>
+ <hash>0x30ca9900</hash>
+ <hash tf="4">0x319fca34</hash>
+ <hash>0x31a0da00</hash>
+ <hash tf="3">0x335abae2</hash>
+ <hash tf="5">0x3375134f</hash>
+ <hash tf="3">0x3390dca8</hash>
+ <hash tf="2">0x33b904df</hash>
+ <hash>0x34596fbe</hash>
+ <hash>0x34678831</hash>
+ <hash tf="13">0x3644ee3d</hash>
+ <hash>0x37625851</hash>
+ <hash>0x378f2bf9</hash>
+ <hash>0x38cf2372</hash>
+ <hash>0x3b113a1c</hash>
+ <hash>0x3ba5e5c0</hash>
+ <hash>0x3c844d77</hash>
+ <hash>0x3c953d00</hash>
+ <hash>0x3caad370</hash>
+ <hash tf="6">0x3da267a3</hash>
+ <hash>0x3df73166</hash>
+ <hash>0x3e3528d6</hash>
+ <hash tf="5">0x3e4adece</hash>
+ <hash>0x3e965fc6</hash>
+ <hash>0x407c4a44</hash>
+ <hash tf="3">0x4112bad3</hash>
+ <hash>0x41382cce</hash>
+ <hash tf="6">0x417e688b</hash>
+ <hash>0x42947696</hash>
+ <hash>0x440809b3</hash>
+ <hash>0x44a3b982</hash>
+ <hash>0x45427c25</hash>
+ <hash>0x46d9746e</hash>
+ <hash tf="3">0x4734e26f</hash>
+ <hash>0x479153cb</hash>
+ <hash>0x47af151a</hash>
+ <hash>0x49191077</hash>
+ <hash tf="13">0x49773bcb</hash>
+ <hash tf="2">0x49ef4768</hash>
+ <hash>0x4a4dabe7</hash>
+ <hash tf="2">0x4aa2058c</hash>
+ <hash>0x4acff599</hash>
+ <hash tf="2">0x4afaa7f8</hash>
+ <hash>0x4b7f1590</hash>
+ <hash tf="3">0x4c5754b4</hash>
+ <hash tf="10">0x4db356cc</hash>
+ <hash>0x5014b9b4</hash>
+ <hash tf="4">0x503c5ec0</hash>
+ <hash>0x50da2633</hash>
+ <hash tf="6">0x51bac419</hash>
+ <hash>0x51f6e5a3</hash>
+ <hash tf="3">0x5248969f</hash>
+ <hash>0x5278de3b</hash>
+ <hash tf="2">0x54024bd5</hash>
+ <hash tf="7">0x545c6155</hash>
+ <hash>0x548f3652</hash>
+ <hash>0x557c9210</hash>
+ <hash>0x56e5e9ea</hash>
+ <hash>0x57277e0d</hash>
+ <hash>0x587e6332</hash>
+ <hash>0x58d36f46</hash>
+ <hash>0x59000d79</hash>
+ <hash>0x5995bd95</hash>
+ <hash tf="2">0x5a883549</hash>
+ <hash tf="3">0x5aa5d6db</hash>
+ <hash>0x5c045541</hash>
+ <hash tf="6">0x5c9592f7</hash>
+ <hash>0x5d0b07c0</hash>
+ <hash>0x5d3095b7</hash>
+ <hash>0x5dbd85c8</hash>
+ <hash>0x5e004465</hash>
+ <hash>0x5f178231</hash>
+ <hash tf="2">0x60a78538</hash>
+ <hash>0x60c1ae7b</hash>
+ <hash tf="3">0x60d34fbe</hash>
+ <hash>0x61815ef3</hash>
+ <hash>0x61a949da</hash>
+ <hash tf="2">0x61eb7833</hash>
+ <hash>0x62ae0b49</hash>
+ <hash>0x62d31689</hash>
+ <hash>0x63e43b74</hash>
+ <hash>0x649d3583</hash>
+ <hash tf="3">0x651ab17e</hash>
+ <hash>0x65a07ebd</hash>
+ <hash>0x65e4c017</hash>
+ <hash>0x65fa08e5</hash>
+ <hash>0x65fc4794</hash>
+ <hash>0x66c26015</hash>
+ <hash>0x66da7249</hash>
+ <hash>0x66effb61</hash>
+ <hash>0x673d8187</hash>
+ <hash>0x678f7d89</hash>
+ <hash>0x67b8cd80</hash>
+ <hash tf="2">0x67fcda23</hash>
+ <hash tf="4">0x689d44fb</hash>
+ <hash tf="13">0x68dcb967</hash>
+ <hash>0x68f691a2</hash>
+ <hash>0x695df690</hash>
+ <hash tf="2">0x69ce3cdb</hash>
+ <hash>0x6bd0c078</hash>
+ <hash tf="27">0x6be0d062</hash>
+ <hash tf="3">0x6c12ba4d</hash>
+ <hash>0x6c830e95</hash>
+ <hash tf="2">0x6cbfc739</hash>
+ <hash tf="2">0x6cecdfbc</hash>
+ <hash>0x6d7452cd</hash>
+ <hash>0x6d92a46a</hash>
+ <hash>0x6e419072</hash>
+ <hash>0x6e571075</hash>
+ <hash>0x6e8c2b2d</hash>
+ <hash>0x6eaff5e7</hash>
+ <hash tf="3">0x6f113454</hash>
+ <hash tf="2">0x6f2a0b4f</hash>
+ <hash>0x6f5e2d28</hash>
+ <hash tf="2">0x6f9a01a4</hash>
+ <hash>0x7093c3ff</hash>
+ <hash>0x70960071</hash>
+ <hash>0x70d8fe2a</hash>
+ <hash>0x70df4399</hash>
+ <hash tf="5">0x72379c26</hash>
+ <hash tf="3">0x7242677b</hash>
+ <hash tf="11">0x726fcb2f</hash>
+ <hash>0x72a85c2f</hash>
+ <hash>0x72aea52d</hash>
+ <hash tf="5">0x7301e71b</hash>
+ <hash tf="6">0x731fafa5</hash>
+ <hash>0x732553c7</hash>
+ <hash>0x73a3cc9f</hash>
+ <hash tf="2">0x73f39139</hash>
+ <hash>0x73ffe708</hash>
+ <hash tf="2">0x7408e3d3</hash>
+ <hash>0x74103dae</hash>
+ <hash>0x743dd8dc</hash>
+ <hash>0x745be999</hash>
+ <hash>0x74a2d584</hash>
+ <hash>0x74d68d13</hash>
+ <hash>0x7580848b</hash>
+ <hash tf="3">0x758daff8</hash>
+ <hash>0x770cc651</hash>
+ <hash>0x78807a32</hash>
+ <hash>0x78c58b7c</hash>
+ <hash tf="3">0x790772e6</hash>
+ <hash>0x79c96d58</hash>
+ <hash tf="2">0x7a0c9171</hash>
+ <hash>0x7a0e2790</hash>
+ <hash>0x7a29158a</hash>
+ <hash>0x7a29f194</hash>
+ <hash tf="2">0x7aed37d6</hash>
+ <hash>0x7b0c5e83</hash>
+ <hash>0x7b3fd108</hash>
+ <hash tf="3">0x7bcef8a3</hash>
+ <hash>0x7bde54cf</hash>
+ <hash>0x7c51da59</hash>
+ <hash tf="8">0x7cde9f87</hash>
+ <hash tf="4">0x7d9dc637</hash>
+ <hash>0x7dea92ca</hash>
+ <hash>0x7ded68ac</hash>
+ <hash>0x7e244620</hash>
+ <hash>0x7e31dcc6</hash>
+ <hash>0x7f1f500f</hash>
+ <hash>0x7f332aee</hash>
+ <hash>0x803e211f</hash>
+ <hash>0x804269e1</hash>
+ <hash tf="2">0x81dfd963</hash>
+ <hash>0x82914232</hash>
+ <hash>0x82ebde52</hash>
+ <hash tf="5">0x832f6402</hash>
+ <hash>0x8368c90b</hash>
+ <hash>0x83bf0eef</hash>
+ <hash>0x84b7f820</hash>
+ <hash>0x85088f60</hash>
+ <hash>0x855af198</hash>
+ <hash tf="2">0x8588da4d</hash>
+ <hash>0x858a176d</hash>
+ <hash tf="2">0x86f7d33f</hash>
+ <hash>0x877d826e</hash>
+ <hash>0x8818dea2</hash>
+ <hash>0x881bb6a6</hash>
+ <hash tf="2">0x8826fccb</hash>
+ <hash>0x890815bb</hash>
+ <hash>0x8928162d</hash>
+ <hash>0x8a0a9589</hash>
+ <hash>0x8a2cec2c</hash>
+ <hash>0x8a8709c7</hash>
+ <hash>0x8c006e64</hash>
+ <hash tf="2">0x8c08745d</hash>
+ <hash>0x8c39e703</hash>
+ <hash>0x8cbdf525</hash>
+ <hash>0x8dd1a773</hash>
+ <hash tf="2">0x8ed3c66a</hash>
+ <hash>0x8f1e654b</hash>
+ <hash tf="4">0x8f230788</hash>
+ <hash>0x8ff45081</hash>
+ <hash>0x9020bbc4</hash>
+ <hash>0x90c80daa</hash>
+ <hash tf="4">0x915832b6</hash>
+ <hash>0x91cea369</hash>
+ <hash>0x9262f7ca</hash>
+ <hash>0x92658e76</hash>
+ <hash tf="2">0x92a2c604</hash>
+ <hash>0x92e7a1f9</hash>
+ <hash>0x931efa65</hash>
+ <hash>0x9372b012</hash>
+ <hash>0x93e8e514</hash>
+ <hash>0x949c8e8b</hash>
+ <hash>0x94dace53</hash>
+ <hash>0x94faa836</hash>
+ <hash tf="4">0x95687dbb</hash>
+ <hash>0x959f59c4</hash>
+ <hash tf="3">0x96ee5ba7</hash>
+ <hash>0x96f12402</hash>
+ <hash>0x97ce4f8b</hash>
+ <hash>0x9a7a586c</hash>
+ <hash>0x9ab76b78</hash>
+ <hash>0x9ac14fb4</hash>
+ <hash tf="2">0x9af0b9f7</hash>
+ <hash>0x9cbaefb6</hash>
+ <hash tf="2">0x9cd5fc7f</hash>
+ <hash tf="2">0x9d4bbb86</hash>
+ <hash>0x9f376fe1</hash>
+ <hash>0x9f6e8fc2</hash>
+ <hash>0x9fd45585</hash>
+ <hash>0x9fdfe7ef</hash>
+ <hash>0x9ff84cdc</hash>
+ <hash>0xa042c8c7</hash>
+ <hash>0xa0c34347</hash>
+ <hash>0xa0f40ea2</hash>
+ <hash tf="7">0xa13a29c8</hash>
+ <hash>0xa16a0b01</hash>
+ <hash>0xa1fe34e5</hash>
+ <hash>0xa2dadcf7</hash>
+ <hash>0xa3916a54</hash>
+ <hash>0xa39c6bea</hash>
+ <hash>0xa4e002a6</hash>
+ <hash>0xa5ee9d48</hash>
+ <hash tf="5">0xa65f0aca</hash>
+ <hash>0xa74d50d6</hash>
+ <hash>0xa7906a39</hash>
+ <hash tf="2">0xa80ba163</hash>
+ <hash>0xa8220113</hash>
+ <hash>0xa865a732</hash>
+ <hash tf="2">0xa95711b9</hash>
+ <hash tf="2">0xa99c7d4e</hash>
+ <hash>0xaa2962a7</hash>
+ <hash>0xab006cf9</hash>
+ <hash>0xab33ae46</hash>
+ <hash>0xab3b5a1e</hash>
+ <hash>0xaca60ce9</hash>
+ <hash tf="7">0xad3453e7</hash>
+ <hash>0xadffc4ec</hash>
+ <hash>0xaeebf882</hash>
+ <hash>0xaf64e464</hash>
+ <hash>0xb03fe07c</hash>
+ <hash>0xb0979b86</hash>
+ <hash>0xb09f34c4</hash>
+ <hash>0xb19d1b2e</hash>
+ <hash tf="11">0xb2297622</hash>
+ <hash>0xb2580c42</hash>
+ <hash tf="4">0xb33fca17</hash>
+ <hash tf="3">0xb3ebb0f5</hash>
+ <hash>0xb4265a62</hash>
+ <hash>0xb4df1536</hash>
+ <hash>0xb4e70d23</hash>
+ <hash tf="12">0xb50080c9</hash>
+ <hash>0xb59da2b2</hash>
+ <hash>0xb5d06cc9</hash>
+ <hash>0xb5faedcc</hash>
+ <hash tf="3">0xb6272d49</hash>
+ <hash>0xb673618f</hash>
+ <hash>0xb69482b0</hash>
+ <hash>0xb747d4bc</hash>
+ <hash tf="3">0xb77650e0</hash>
+ <hash>0xba4681c4</hash>
+ <hash>0xbac760f9</hash>
+ <hash>0xbae4bd6a</hash>
+ <hash>0xbb7b6508</hash>
+ <hash>0xbbcffabf</hash>
+ <hash>0xbbe49460</hash>
+ <hash>0xbc19ec24</hash>
+ <hash>0xbee6542b</hash>
+ <hash tf="13">0xbfb3e35b</hash>
+ <hash tf="2">0xc0681d07</hash>
+ <hash tf="2">0xc13a27e6</hash>
+ <hash>0xc18f9208</hash>
+ <hash>0xc30c91e9</hash>
+ <hash>0xc366bb05</hash>
+ <hash tf="2">0xc396ac05</hash>
+ <hash>0xc3f6f3a6</hash>
+ <hash tf="6">0xc4575152</hash>
+ <hash tf="3">0xc55df37a</hash>
+ <hash tf="6">0xc5e34a87</hash>
+ <hash>0xc6a4071d</hash>
+ <hash tf="2">0xc770e2d5</hash>
+ <hash tf="2">0xc7b759c8</hash>
+ <hash>0xc7e0b0ee</hash>
+ <hash>0xc841ebb8</hash>
+ <hash>0xc8830d6c</hash>
+ <hash>0xc893245b</hash>
+ <hash>0xc8b80681</hash>
+ <hash>0xcac239d0</hash>
+ <hash>0xcacd6461</hash>
+ <hash>0xcad0a6c5</hash>
+ <hash>0xcae8186c</hash>
+ <hash>0xcb3daad7</hash>
+ <hash>0xcbd64864</hash>
+ <hash>0xcc014d86</hash>
+ <hash>0xccc4d091</hash>
+ <hash>0xcdb5bfae</hash>
+ <hash>0xcdd127cd</hash>
+ <hash>0xce04b5d7</hash>
+ <hash>0xceb28667</hash>
+ <hash>0xcf62387a</hash>
+ <hash>0xcf85f5af</hash>
+ <hash>0xd0713380</hash>
+ <hash>0xd1ea67d9</hash>
+ <hash>0xd2289842</hash>
+ <hash tf="3">0xd27fa9ef</hash>
+ <hash>0xd2902086</hash>
+ <hash>0xd36e0251</hash>
+ <hash>0xd3cfa6f9</hash>
+ <hash>0xd45379b8</hash>
+ <hash>0xd5967a31</hash>
+ <hash>0xd69addf0</hash>
+ <hash tf="5">0xd76b601b</hash>
+ <hash>0xd7c41316</hash>
+ <hash tf="3">0xd978de06</hash>
+ <hash>0xda627ffb</hash>
+ <hash>0xda769245</hash>
+ <hash tf="2">0xdb7ef658</hash>
+ <hash>0xdbe5712c</hash>
+ <hash>0xdbeea634</hash>
+ <hash>0xdc47259c</hash>
+ <hash>0xdc67f76b</hash>
+ <hash tf="21">0xdd9bf693</hash>
+ <hash tf="4">0xddd2070f</hash>
+ <hash tf="3">0xdf14a921</hash>
+ <hash>0xdf80c955</hash>
+ <hash>0xdf9fe654</hash>
+ <hash tf="14">0xe0346663</hash>
+ <hash>0xe049b330</hash>
+ <hash>0xe21f7a4c</hash>
+ <hash>0xe2614958</hash>
+ <hash tf="2">0xe3527c1a</hash>
+ <hash>0xe3f0037e</hash>
+ <hash>0xe4796c2f</hash>
+ <hash>0xe48dd0b4</hash>
+ <hash>0xe48fc0e0</hash>
+ <hash>0xe638bbe3</hash>
+ <hash>0xe65bee83</hash>
+ <hash>0xe762f750</hash>
+ <hash tf="6">0xe78d4f1d</hash>
+ <hash tf="2">0xe87a72e5</hash>
+ <hash tf="6">0xe90d476f</hash>
+ <hash>0xe9523f58</hash>
+ <hash tf="3">0xea6eeba2</hash>
+ <hash>0xea8aeb1c</hash>
+ <hash tf="12">0xeab649d2</hash>
+ <hash>0xec660d7b</hash>
+ <hash tf="5">0xeca8f248</hash>
+ <hash>0xed3964eb</hash>
+ <hash tf="3">0xed5efc78</hash>
+ <hash>0xed6750bc</hash>
+ <hash tf="2">0xee551fef</hash>
+ <hash>0xeed7f9fd</hash>
+ <hash>0xef754400</hash>
+ <hash>0xefa8f093</hash>
+ <hash>0xf1999ca3</hash>
+ <hash>0xf2415c26</hash>
+ <hash tf="3">0xf2f0a9d8</hash>
+ <hash tf="3">0xf3005f6c</hash>
+ <hash>0xf3189cb1</hash>
+ <hash>0xf413491c</hash>
+ <hash>0xf4e6a6a7</hash>
+ <hash>0xf5052f91</hash>
+ <hash>0xf5a2c616</hash>
+ <hash>0xf6625655</hash>
+ <hash>0xf6770cb8</hash>
+ <hash>0xf6adc487</hash>
+ <hash tf="2">0xf7636758</hash>
+ <hash>0xf81f3d71</hash>
+ <hash>0xf83c5e95</hash>
+ <hash>0xf8592bf7</hash>
+ <hash>0xf8704b45</hash>
+ <hash tf="8">0xf9886070</hash>
+ <hash tf="4">0xf9d6b570</hash>
+ <hash tf="6">0xfadffa04</hash>
+ <hash>0xfbb40313</hash>
+ <hash tf="3">0xfbfd21e3</hash>
+ <hash tf="3">0xfc022a37</hash>
+ <hash tf="2">0xfc14eb38</hash>
+ <hash>0xfd89347f</hash>
+ <hash>0xfd8affe9</hash>
+ <hash>0xfe1d77f2</hash>
+ <hash>0xfe83b709</hash>
+ <hash tf="4">0xfe8bbd2b</hash>
+ <hash tf="3">0xfea94715</hash>
+</lshcosine>
+</fdesc>
+<fdesc name="FUN_00111804" addr="0x111804">
+<lshcosine>
+ <hash>0x4dc6f6e1</hash>
+ <hash>0x7b3fd108</hash>
+ <hash>0x869a90ae</hash>
+</lshcosine>
+</fdesc>
+<fdesc name="FUN_001118b0" addr="0x1118b0">
+<lshcosine>
+ <hash>0x58e282ec</hash>
+ <hash>0x90790e2c</hash>
+ <hash>0xca0bb8a0</hash>
+</lshcosine>
+<call dest="FUN_00111804" addr="0x111804"/>
+<flags>0x4</flags>
+</fdesc>
+<fdesc name="entry" addr="0x110b80">
+<lshcosine>
+ <hash>0x7e88e32</hash>
+ <hash>0xbe28207</hash>
+ <hash tf="10">0x21ab6183</hash>
+ <hash>0x26dde1c5</hash>
+ <hash>0x29ed6c42</hash>
+ <hash>0x33181322</hash>
+ <hash>0x36b7c33e</hash>
+ <hash>0x3d09de58</hash>
+ <hash>0x3ef9e314</hash>
+ <hash>0x40ae1f11</hash>
+ <hash>0x4236c51a</hash>
+ <hash>0x470d7c42</hash>
+ <hash>0x475db1b9</hash>
+ <hash>0x4cc2b042</hash>
+ <hash tf="3">0x545c6155</hash>
+ <hash tf="2">0x5995bd95</hash>
+ <hash>0x6214d0b4</hash>
+ <hash tf="2">0x6777eb08</hash>
+ <hash>0x6f5fb086</hash>
+ <hash>0x78bf470b</hash>
+ <hash>0x79f63501</hash>
+ <hash>0x9f07132f</hash>
+ <hash>0xaa93705a</hash>
+ <hash>0xab3b5a1e</hash>
+ <hash>0xabef06bb</hash>
+ <hash>0xb0be820c</hash>
+ <hash>0xc17e1379</hash>
+ <hash>0xcb460f81</hash>
+ <hash>0xd671ff84</hash>
+ <hash>0xd7277d01</hash>
+ <hash>0xe4d97b23</hash>
+ <hash>0xed0bebbe</hash>
+ <hash tf="12">0xf16dce35</hash>
+ <hash>0xf514ee0c</hash>
+ <hash>0xfd71587b</hash>
+</lshcosine>
+<call dest="FUN_00110c24" addr="0x110c24"/>
+<call dest="FUN_001118b0" addr="0x1118b0"/>
+</fdesc>
+</execlist>
+</description>
